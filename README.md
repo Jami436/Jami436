@@ -1,7 +1,7 @@
 # Muhammad Jami Ahad
 
 **Backend & AI Systems Engineer** · BSAI @ QUEST (Class of 2028)  
-Building APIs, Retrieval-Augmented Generation (RAG) pipelines, automation tools, and applied ML systems in Python.
+Building APIs, Retrieval-Augmented Generation (RAG) pipelines, automation tools, and applied ML systems in Python..
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-111827?style=flat-square)](https://portfolio-website-eight-omega-98.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jami--ahad-0A66C2?style=flat-square)](https://linkedin.com/in/jami-ahad-a12977330)
